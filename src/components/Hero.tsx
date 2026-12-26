@@ -37,15 +37,15 @@ export default function Hero({ onPlay, onResume, profileId }: { onPlay: () => vo
   const glowX = useTransform(px, [-1, 1], ['-6%', '6%']);
 
   const meta = [
-    '5.6+ Years Exp',
+    'Nearly 5 Years',
     'AWS Solutions Architect',
-    'CKA Certified',
-    `${projects.length} Architectures`,
+    '6 Projects · 24 Environments',
+    `${projects.length} Cloud Projects`,
   ];
 
   const floating = [
     { text: '99.95%', sub: 'Production Uptime', pos: 'left-[2%] top-[30%]', depth: 1 },
-    { text: '$136K Saved', sub: 'AWS FinOps', pos: 'right-[0%] top-[18%]', depth: -1 },
+    { text: '$120K Saved', sub: 'AWS · 24 months', pos: 'right-[0%] top-[18%]', depth: -1 },
     { text: 'K8s · Terraform · ArgoCD', sub: 'DevOps & GitOps', pos: 'right-[4%] bottom-[24%]', depth: 0.6 },
   ];
 
@@ -128,7 +128,7 @@ export default function Hero({ onPlay, onResume, profileId }: { onPlay: () => vo
         </motion.p>
 
         <motion.div variants={item} className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 text-[13px] font-medium text-mist">
-          <span className="rounded border border-white/25 px-1.5 py-px text-[10px] font-bold tracking-wider text-bone">CLOUD & DEVSECOPS</span>
+          <span className="rounded border border-white/25 px-1.5 py-px text-[10px] font-bold tracking-wider text-bone">AWS DEVOPS</span>
           {meta.map((m, i) => (
             <span key={m} className="flex items-center gap-3">
               {i > 0 && <span className="h-1 w-1 rounded-full bg-smoke" />}

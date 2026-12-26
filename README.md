@@ -1,6 +1,8 @@
 # SUBRATA — THE SERIES
 
-A cinematic, streaming-inspired portfolio for **Subrata Sikdar**: Senior Cloud and DevSecOps Engineer, AWS Solutions Architect, and CKA Certified.
+A cinematic, streaming-inspired portfolio for **Subrata Sikdar**: AWS DevOps Engineer and AWS Certified Solutions Architect – Associate.
+
+[Live portfolio and resume](https://portfoliosubratasikdar.vercel.app/recruiter/) · This public edition is maintained separately from the live deployment.
 Every section is an episode, every architecture is an Original, and the whole site plays like a series.
 
 > A personal portfolio with a fictional streaming-platform look. It is not affiliated with Netflix or any other streaming service and uses none of their logos.

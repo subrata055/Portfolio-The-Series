@@ -5,7 +5,7 @@ import { EASE, SectionHeading, Tilt } from './fx';
 export default function About() {
   const facts = [
     { k: 'Now', v: `${experience[0].role}`, s: `${experience[0].company} · ${experience[0].place}` },
-    { k: 'Credentials', v: 'CKA & AWS Solutions Architect', s: 'Production Verified' },
+    { k: 'Credentials', v: 'AWS Solutions Architect – Associate', s: 'Valid through June 2028' },
     { k: 'Core Stack', v: 'Kubernetes & Terraform', s: 'AWS · Azure · ArgoCD · Docker' },
     { k: 'Based in', v: profile.location, s: 'India' },
   ];

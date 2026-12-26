@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 740" role="img" aria-labelledby="t d" font-family="Arial, sans-serif">
+<title id="t">EC2 to Amazon EKS</title><desc id="d">Reference cutover design  /  Concurrent environments and gradual traffic shifts. Route 53 weighted DNS. Proposed EKS shares of 5%, 25%, 50% and 100%. Increase DNS weight after health checks pass. Existing environment. Amazon EC2 Auto Scaling. Monolithic application. New environment. ALB → Amazon EKS · 15+ microservices. Terraform and Helm. Health checks and rollback. Check ALB health, readiness, error rate, p95 latency and pod restarts. Restore EC2 DNS weights and allow for cached responses</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#c084fc"/></marker></defs>
+<rect width="900" height="740" fill="#090a10"/>
+<text x="450" y="44" fill="#c084fc" font-size="31" text-anchor="middle">EC2 to Amazon EKS</text>
+<text x="450" y="80" fill="#ecebf3" font-size="19" text-anchor="middle">Reference cutover design  /  Concurrent environments and gradual traffic shifts</text>
+<rect x="40" y="115" width="820" height="120" rx="13" fill="#171922" stroke="#c084fc"/>
+<text x="450" y="150" fill="#c084fc" font-size="23" text-anchor="middle">Route 53 weighted DNS</text>
+<text x="450" y="185" fill="#ecebf3" font-size="20" text-anchor="middle">Proposed EKS shares of 5%, 25%, 50% and 100%</text>
+<text x="450" y="214" fill="#ecebf3" font-size="20" text-anchor="middle">Increase DNS weight after health checks pass</text>
+<rect x="40" y="295" width="400" height="120" rx="13" fill="#171922" stroke="#c084fc"/>
+<text x="240" y="330" fill="#c084fc" font-size="23" text-anchor="middle">Existing environment</text>
+<text x="240" y="365" fill="#ecebf3" font-size="20" text-anchor="middle">Amazon EC2 Auto Scaling</text>
+<text x="240" y="394" fill="#ecebf3" font-size="20" text-anchor="middle">Monolithic application</text>
+<path d="M450 235v26H240V291" stroke="#c084fc" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="460" y="295" width="400" height="120" rx="13" fill="#171922" stroke="#c084fc"/>
+<text x="660" y="330" fill="#c084fc" font-size="23" text-anchor="middle">New environment</text>
+<text x="660" y="365" fill="#ecebf3" font-size="20" text-anchor="middle">ALB → Amazon EKS · 15+ microservices</text>
+<text x="660" y="394" fill="#ecebf3" font-size="20" text-anchor="middle">Terraform and Helm</text>
+<path d="M450 235v26H660V291" stroke="#c084fc" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="40" y="475" width="820" height="120" rx="13" fill="#171922" stroke="#c084fc"/>
+<text x="450" y="510" fill="#c084fc" font-size="23" text-anchor="middle">Health checks and rollback</text>
+<text x="450" y="545" fill="#ecebf3" font-size="20" text-anchor="middle">Check ALB health, readiness, error rate, p95 latency and pod restarts</text>
+<text x="450" y="574" fill="#ecebf3" font-size="20" text-anchor="middle">Restore EC2 DNS weights and allow for cached responses</text>
+<path d="M240 415v26H450V471" stroke="#c084fc" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M660 415v26H450V471" stroke="#c084fc" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="450" y="655" fill="#c084fc" font-size="21" text-anchor="middle">Reported outcome  /  No migration downtime</text>
+<text x="450" y="693" fill="#ecebf3" font-size="19" text-anchor="middle">99.95% uptime over more than 18 months · Navigator</text>
+</svg>

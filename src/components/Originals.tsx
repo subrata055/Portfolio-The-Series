@@ -23,7 +23,7 @@ function Intro() {
       </p>
       <RevealText as="h2" text="ORIGINALS" className="font-display text-[clamp(3.5rem,9vw,8rem)] leading-[0.85] text-bone" />
       <p className="mt-4 max-w-sm text-[15px] leading-relaxed text-mist">
-        Production-tested cloud infrastructure and DevSecOps platforms from Subrata's GitHub — featuring Kubernetes GitOps, AWS Terraform, Service Mesh, and automated CI/CD.
+        Production case studies and public engineering demos covering AWS migrations, cloud costs, Terraform, Kubernetes and CI/CD.
       </p>
       <p className="mt-6 hidden text-xs tracking-[0.24em] text-smoke lg:block">SCROLL TO BROWSE →</p>
     </div>
