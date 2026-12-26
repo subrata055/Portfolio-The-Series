@@ -285,7 +285,7 @@ export const projects: Project[] = [
     "build": [
       "The workflow builds microservice images and scans them with Trivy.",
       "Helm and Argo CD define how the application is deployed.",
-      "The Argo CD example tracks the upstream sample repository. My workflow shows how to build and scan individual services."
+      "Argo CD reads the versioned Helm chart in my repository. Review the image tags and sync manually after the security gate passes."
     ],
     "features": [
       "Image builds",
@@ -334,9 +334,9 @@ export const projects: Project[] = [
       "Kubernetes"
     ],
     "build": [
-      "The Jenkinsfile checks out the upstream sample from jaiswaladi246. The pipeline runs Gitleaks and SonarQube checks on the client and API.",
-      "Trivy scans the filesystem before the pipeline publishes Docker images.",
-      "A manual approval gates the production stage. The final step checks Kubernetes pods and ingress."
+      "Jenkins checks out my maintained repository and requires Gitleaks and SonarQube checks to pass.",
+      "Trivy checks the filesystem and both commit-tagged images before publication to GHCR.",
+      "A reviewer approves the sandbox deployment. The pipeline waits for rollouts and checks the frontend and database health endpoint."
     ],
     "features": [
       "Quality gates",
@@ -387,7 +387,7 @@ export const projects: Project[] = [
     "build": [
       "Define public and private subnets in a dedicated VPC.",
       "Configure separate IAM roles for the cluster and its worker nodes.",
-      "Manage the EKS cluster and node group through Terraform."
+      "Validate private EKS clusters and managed node groups with mocked plans for dev and production."
     ],
     "features": [
       "VPC subnets",
